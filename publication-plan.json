@@ -1,0 +1,67 @@
+{
+  "products": [
+    {
+      "previous": "invoicedock",
+      "repository": "counterfoil",
+      "name": "Counterfoil",
+      "commit": "60a50a1291f49816656d4e6b26315dd0cadb1c13"
+    },
+    {
+      "previous": "caselane",
+      "repository": "afterword",
+      "name": "Afterword",
+      "commit": "e6b8c80e6dbfec6bf60a78979f135a54b2b02c3e"
+    },
+    {
+      "previous": "rowport",
+      "repository": "first-pass",
+      "name": "First Pass",
+      "commit": "b1d0aaaeb5a87c3d925c62137cad43fb7d9aa7e0"
+    },
+    {
+      "previous": "slotharbor",
+      "repository": "open-hours",
+      "name": "Open Hours",
+      "commit": "342d6c6c2d84149a69e8de37073be8db5742cda3"
+    },
+    {
+      "previous": "vaultrail",
+      "repository": "exit-window",
+      "name": "Exit Window",
+      "commit": "4ff1d1ce7b995d9ff1ce84f4649c7943e1fec259"
+    },
+    {
+      "previous": "directorygate",
+      "repository": "roster",
+      "name": "Roster",
+      "commit": "cfc5f71cfc7c197616e39e180e0c7324785298ef"
+    },
+    {
+      "previous": "creditlens",
+      "repository": "compute-ledger",
+      "name": "Compute Ledger",
+      "commit": "5cd74b13052cdbee33773d73752b5afd99738cf5"
+    },
+    {
+      "previous": "opsrelay",
+      "repository": "dispatch",
+      "name": "Dispatch",
+      "commit": "0bd5b29737a72a400e981eb08a711e56296beb10"
+    },
+    {
+      "previous": "citedesk",
+      "repository": "commonplace",
+      "name": "Commonplace",
+      "commit": "05cbf84e6dd72f9b177e6944ba932652e411aea8"
+    },
+    {
+      "previous": "auditpilot",
+      "repository": "consent-observatory",
+      "name": "Consent Observatory",
+      "commit": "9797f2670336b091d9bd1299cdddf88b9b91d63c"
+    }
+  ],
+  "oldProjectEntryLinks": "Static redirect pages plus a bounded path router",
+  "hostedBackendClaimed": false,
+  "paidHosting": false
+}

@@ -1,0 +1,82 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Ten small Python automation examples for CSV, JSON and Excel, with actual generated outputs, public source and clear starting scopes."><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Small automation tasks | Alex Sem</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="quick-tasks.css"></head><body><header><a class="brand" href="./"><span aria-hidden="true">S</span>SemmAlexx</a><nav aria-label="Portfolio"><a href="./">Products</a><a href="#tasks">10 small tasks</a><a href="https://www.fiverr.com/alexxsemm">Fiverr ↗</a></nav></header><main><section class="hero"><p class="eyebrow">A small place to start</p><h1>One task.<br>A clear handover.</h1><p class="intro">Ten different ways to start with Python automation. Choose the repeated task that resembles your work, then share a redacted sample through Fiverr.</p><a class="hero-link" href="https://www.fiverr.com/alexxsemm">Discuss your task on Fiverr ↗</a><div class="proof"><span>10 actual reference runs</span><span>24 automated checks passed</span><span>Python source, setup and sample output</span></div></section><section class="scope-note"><h2>Agree the finish before ordering.</h2><p>These are independent, AI-assisted examples using synthetic data. Prices below are indicative quotes for the stated scope. Delivery starts after complete agreed requirements. Your confirmed Fiverr package or custom offer controls the price, scope and schedule. Larger inputs, changed schemas and extra systems are reviewed separately.</p></section><section id="tasks" aria-label="Ten automation examples"><div class="products"><article class="product" id="csv-dedupe"><div class="card-content"><div class="card-meta"><span>01 / CSV/JSON</span><span>Working reference</span></div><h2>Remove exact duplicates</h2><p>One contact list, one agreed ID, keep the first identical row. Conflicting duplicates stop for review.</p><p class="result">3 rows -&gt; 2 unique contacts</p><p><strong>Example scope:</strong> 1 CSV schema, up to 5,000 rows, one ID rule and one output.</p><p class="quote">Indicative quote: $100 · 2 days</p><details><summary>Inspect the actual sample</summary><h3>Input</h3><pre>source.csv
+contact_id,name,email
+C-001,Morgan Vale,morgan@example.invalid
+C-002,Casey North,casey@example.invalid
+C-001,Morgan Vale,morgan@example.invalid</pre><h3>Generated output</h3><pre>contact_id,name,email
+C-001,Morgan Vale,morgan@example.invalid
+C-002,Casey North,casey@example.invalid</pre><p>Source unchanged: verified by SHA-256 before and after this run.</p></details><div class="card-links"><a class="primary" href="https://www.fiverr.com/s/3AbobGa">Discuss this task on Fiverr ↗</a><a href="https://github.com/SemmAlexx/SemmAlexx.github.io/tree/main/examples/small-automations">Source &amp; checks</a></div></div></article><article class="product" id="json-flatten"><div class="card-content"><div class="card-meta"><span>02 / CSV/JSON</span><span>Working reference</span></div><h2>Turn nested JSON into CSV</h2><p>Map agreed fields from a saved JSON export into a spreadsheet-ready table.</p><p class="result">2 JSON records -&gt; 2 CSV rows</p><p><strong>Example scope:</strong> One saved JSON schema, three mapped fields, up to 5,000 records and one CSV.</p><p class="quote">Indicative quote: $100 · 2 days</p><details><summary>Inspect the actual sample</summary><h3>Input</h3><pre>source.json
+[
+  {&quot;order_id&quot;:&quot;DEMO-001&quot;,&quot;customer&quot;:{&quot;name&quot;:&quot;Morgan Vale&quot;},&quot;amount&quot;:&quot;120.50&quot;},
+  {&quot;order_id&quot;:&quot;DEMO-002&quot;,&quot;customer&quot;:{&quot;name&quot;:&quot;Casey North&quot;},&quot;amount&quot;:&quot;7.00&quot;}
+]</pre><h3>Generated output</h3><pre>order_id,customer_name,amount
+DEMO-001,Morgan Vale,120.50
+DEMO-002,Casey North,7.00</pre><p>Source unchanged: verified by SHA-256 before and after this run.</p></details><div class="card-links"><a class="primary" href="https://www.fiverr.com/s/3AbobGa">Discuss this task on Fiverr ↗</a><a href="https://github.com/SemmAlexx/SemmAlexx.github.io/tree/main/examples/small-automations">Source &amp; checks</a></div></div></article><article class="product" id="csv-merge"><div class="card-content"><div class="card-meta"><span>03 / CSV/JSON</span><span>Working reference</span></div><h2>Combine recurring CSV exports</h2><p>Bring same-schema exports into one file and refuse duplicate order IDs.</p><p class="result">2 source files -&gt; 3 combined rows</p><p><strong>Example scope:</strong> Two CSV files, one fixed schema, up to 5,000 rows each and one combined output.</p><p class="quote">Indicative quote: $250 · 5 days</p><details><summary>Inspect the actual sample</summary><h3>Input</h3><pre>north-south.csv
+order_id,region,amount
+DEMO-001,North,120.50
+DEMO-002,South,7.00
+
+late-orders.csv
+order_id,region,amount
+DEMO-003,North,89.00</pre><h3>Generated output</h3><pre>order_id,region,amount
+DEMO-001,North,120.50
+DEMO-002,South,7.00
+DEMO-003,North,89.00</pre><p>Source unchanged: verified by SHA-256 before and after this run.</p></details><div class="card-links"><a class="primary" href="https://www.fiverr.com/s/3AbobGa">Discuss this task on Fiverr ↗</a><a href="https://github.com/SemmAlexx/SemmAlexx.github.io/tree/main/examples/small-automations">Source &amp; checks</a></div></div></article><article class="product" id="reconcile"><div class="card-content"><div class="card-meta"><span>04 / CSV/JSON</span><span>Working reference</span></div><h2>Find differences between two lists</h2><p>Compare invoice IDs and decimal amounts. Show matches, changed amounts and missing records.</p><p class="result">4 IDs -&gt; 4 explicit comparison statuses</p><p><strong>Example scope:</strong> Two CSV exports with the same fixed schema, one ID, one amount field and one comparison CSV.</p><p class="quote">Indicative quote: $250 · 5 days</p><details><summary>Inspect the actual sample</summary><h3>Input</h3><pre>ledger-a.csv
+invoice_id,amount
+I-001,120.50
+I-002,7.00
+I-003,89.00
+
+ledger-b.csv
+invoice_id,amount
+I-001,120.50
+I-002,8.00
+I-004,45.60</pre><h3>Generated output</h3><pre>invoice_id,left_amount,right_amount,status
+I-001,120.50,120.50,matched
+I-002,7.00,8.00,amount_changed
+I-003,89.00,,missing_right
+I-004,,45.60,missing_left</pre><p>Source unchanged: verified by SHA-256 before and after this run.</p></details><div class="card-links"><a class="primary" href="https://www.fiverr.com/s/3AbobGa">Discuss this task on Fiverr ↗</a><a href="https://github.com/SemmAlexx/SemmAlexx.github.io/tree/main/examples/small-automations">Source &amp; checks</a></div></div></article><article class="product" id="validate"><div class="card-content"><div class="card-meta"><span>05 / CSV/JSON</span><span>Working reference</span></div><h2>Flag records before an import</h2><p>Annotate rows with missing IDs, invalid email shape or invalid amounts so an operator can review them.</p><p class="result">3 records -&gt; 1 accepted, 2 for review</p><p><strong>Example scope:</strong> One CSV, three agreed validation rules, up to 5,000 rows and one annotated output.</p><p class="quote">Indicative quote: $100 · 2 days</p><details><summary>Inspect the actual sample</summary><h3>Input</h3><pre>source.csv
+order_id,email,amount
+DEMO-001,morgan@example.invalid,120.5
+,missing-at,NaN
+DEMO-003,casey@example.invalid,-2</pre><h3>Generated output</h3><pre>order_id,email,amount,validation,issues
+DEMO-001,morgan@example.invalid,120.5,accepted,
+,missing-at,NaN,review,missing_order_id;email_shape;invalid_amount
+DEMO-003,casey@example.invalid,&#x27;-2,review,invalid_amount</pre><p>Source unchanged: verified by SHA-256 before and after this run.</p></details><div class="card-links"><a class="primary" href="https://www.fiverr.com/s/3AbobGa">Discuss this task on Fiverr ↗</a><a href="https://github.com/SemmAlexx/SemmAlexx.github.io/tree/main/examples/small-automations">Source &amp; checks</a></div></div></article><article class="product" id="utc-dates"><div class="card-content"><div class="card-meta"><span>06 / CSV/JSON</span><span>Working reference</span></div><h2>Align exported event times</h2><p>Convert timestamps with explicit offsets into UTC. Ambiguous dates stop instead of using a guessed timezone.</p><p class="result">2 explicit offsets -&gt; the same UTC instant</p><p><strong>Example scope:</strong> One CSV schema, one timestamp column, up to 5,000 rows and one UTC CSV.</p><p class="quote">Indicative quote: $100 · 2 days</p><details><summary>Inspect the actual sample</summary><h3>Input</h3><pre>source.csv
+event_id,timestamp
+E-001,2026-12-12T15:30:00+02:00
+E-002,2026-12-12T08:30:00-05:00</pre><h3>Generated output</h3><pre>event_id,timestamp
+E-001,2026-12-12T13:30:00Z
+E-002,2026-12-12T13:30:00Z</pre><p>Source unchanged: verified by SHA-256 before and after this run.</p></details><div class="card-links"><a class="primary" href="https://www.fiverr.com/s/3AbobGa">Discuss this task on Fiverr ↗</a><a href="https://github.com/SemmAlexx/SemmAlexx.github.io/tree/main/examples/small-automations">Source &amp; checks</a></div></div></article><article class="product" id="csv-delimiter"><div class="card-content"><div class="card-meta"><span>07 / CSV/JSON</span><span>Working reference</span></div><h2>Fix a CSV format mismatch</h2><p>Convert an agreed semicolon-separated UTF-8 export to comma-separated CSV while preserving quoted punctuation.</p><p class="result">Quoted semicolons and commas retained</p><p><strong>Example scope:</strong> One schema, one known delimiter conversion, up to 5,000 rows and one output.</p><p class="quote">Indicative quote: $100 · 2 days</p><details><summary>Inspect the actual sample</summary><h3>Input</h3><pre>source.csv
+contact_id;name;email
+C-001;&quot;Morgan; Vale&quot;;morgan@example.invalid
+C-002;Casey, North;casey@example.invalid</pre><h3>Generated output</h3><pre>contact_id,name,email
+C-001,Morgan; Vale,morgan@example.invalid
+C-002,&quot;Casey, North&quot;,casey@example.invalid</pre><p>Source unchanged: verified by SHA-256 before and after this run.</p></details><div class="card-links"><a class="primary" href="https://www.fiverr.com/s/3AbobGa">Discuss this task on Fiverr ↗</a><a href="https://github.com/SemmAlexx/SemmAlexx.github.io/tree/main/examples/small-automations">Source &amp; checks</a></div></div></article><article class="product" id="excel-cleanup"><div class="card-content"><div class="card-meta"><span>08 / Excel</span><span>Working reference</span></div><h2>Clean an Excel contact sheet</h2><p>Normalize text fields and email case in a new XLSX workbook. The source is preserved.</p><p class="result">2 rows -&gt; clean names and email case</p><p><strong>Example scope:</strong> One plain XLSX worksheet, up to three agreed rules, 5,000 rows, 20 columns and one output sheet.</p><p class="quote">Indicative quote: $100 · 2 days</p><details><summary>Inspect the actual sample</summary><h3>Input</h3><pre>source.xlsx
+Contacts
+contact_id | name | email
+C-001 |   Morgan Vale   | MORGAN@EXAMPLE.INVALID
+C-002 |   Casey North   | CASEY@EXAMPLE.INVALID</pre><h3>Generated output</h3><pre>Clean contacts
+contact_id | name | email
+C-001 | Morgan Vale | morgan@example.invalid
+C-002 | Casey North | casey@example.invalid</pre><p>Source unchanged: verified by SHA-256 before and after this run.</p></details><div class="card-links"><a class="primary" href="https://www.fiverr.com/alexxsemm">Discuss this task on Fiverr ↗</a><a href="https://github.com/SemmAlexx/SemmAlexx.github.io/tree/main/examples/small-automations">Source &amp; checks</a></div></div></article><article class="product" id="excel-report"><div class="card-content"><div class="card-meta"><span>09 / Excel</span><span>Working reference</span></div><h2>Refresh an Excel summary</h2><p>Calculate grouped totals in Python and write a reusable, formatted XLSX summary.</p><p class="result">3 orders -&gt; 2 regions, total 216.50</p><p><strong>Example scope:</strong> One plain XLSX source sheet, one group, one decimal amount, up to 5,000 rows and one summary sheet.</p><p class="quote">Indicative quote: $100 · 2 days</p><details><summary>Inspect the actual sample</summary><h3>Input</h3><pre>source.xlsx
+Sales
+order_id | region | amount
+DEMO-001 | North | 120.50
+DEMO-002 | South | 7.00
+DEMO-003 | North | 89.00</pre><h3>Generated output</h3><pre>Region totals
+region | orders | total_amount
+North | 2 | 209.50
+South | 1 | 7.00</pre><p>Source unchanged: verified by SHA-256 before and after this run.</p></details><div class="card-links"><a class="primary" href="https://www.fiverr.com/alexxsemm">Discuss this task on Fiverr ↗</a><a href="https://github.com/SemmAlexx/SemmAlexx.github.io/tree/main/examples/small-automations">Source &amp; checks</a></div></div></article><article class="product" id="excel-merge"><div class="card-content"><div class="card-meta"><span>10 / Excel</span><span>Working reference</span></div><h2>Consolidate Excel workbooks</h2><p>Combine same-schema worksheets, retain source-file names and refuse duplicate order IDs.</p><p class="result">2 workbooks -&gt; 3 rows with provenance</p><p><strong>Example scope:</strong> Two plain XLSX workbooks, one fixed schema, up to 5,000 rows each and one consolidated sheet.</p><p class="quote">Indicative quote: $200 · 4 days</p><details><summary>Inspect the actual sample</summary><h3>Input</h3><pre>region-a.xlsx
+Sales
+order_id | region | amount
+DEMO-001 | North | 120.50
+DEMO-002 | South | 7.00
+
+region-b.xlsx
+Sales
+order_id | region | amount
+DEMO-003 | North | 89.00</pre><h3>Generated output</h3><pre>Consolidated
+order_id | region | amount | source_file
+DEMO-001 | North | 120.50 | region-a.xlsx
+DEMO-002 | South | 7.00 | region-a.xlsx
+DEMO-003 | North | 89.00 | region-b.xlsx</pre><p>Source unchanged: verified by SHA-256 before and after this run.</p></details><div class="card-links"><a class="primary" href="https://www.fiverr.com/alexxsemm">Discuss this task on Fiverr ↗</a><a href="https://github.com/SemmAlexx/SemmAlexx.github.io/tree/main/examples/small-automations">Source &amp; checks</a></div></div></article></div></section><section class="delivery"><div><p class="eyebrow">How we start</p><h2>Send a sample.<br>Define the result.</h2><p>A small synthetic or redacted sample, the expected output, your rules and where the script will run are enough to begin a scope review.</p></div><ol><li><b>Confirm the scope.</b> Agree on inputs, outputs, rules, limits, delivery and acceptance checks through Fiverr.</li><li><b>Inspect a sample run.</b> Review generated output and relevant checks against the agreed criteria.</li><li><b>Run it again.</b> Receive the Python source and local setup notes. The stated revision allowance covers the agreed scope.</li></ol></section><footer><p>Independent reference examples with synthetic data and AI assistance. No client engagements, earnings, measured savings or production certifications are claimed. Plain XLSX examples do not execute macros or recalculate Excel formulas.</p><a href="https://github.com/SemmAlexx/SemmAlexx.github.io/tree/main/examples/small-automations">Reproduce the examples ↗</a></footer></main></body></html>

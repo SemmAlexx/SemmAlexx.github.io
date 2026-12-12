@@ -1,0 +1,29 @@
+test_01_exact_duplicates_removed (test_quick_tasks.WorkflowChecks.test_01_exact_duplicates_removed) ... ok
+test_02_nested_json_mapping (test_quick_tasks.WorkflowChecks.test_02_nested_json_mapping) ... ok
+test_03_merge_preserves_source_order (test_quick_tasks.WorkflowChecks.test_03_merge_preserves_source_order) ... ok
+test_04_reconciliation_classifies_all_differences (test_quick_tasks.WorkflowChecks.test_04_reconciliation_classifies_all_differences) ... ok
+test_05_invalid_rows_retain_reasons (test_quick_tasks.WorkflowChecks.test_05_invalid_rows_retain_reasons) ... ok
+test_06_offsets_resolve_same_utc_instant (test_quick_tasks.WorkflowChecks.test_06_offsets_resolve_same_utc_instant) ... ok
+test_07_delimiter_handles_embedded_punctuation (test_quick_tasks.WorkflowChecks.test_07_delimiter_handles_embedded_punctuation) ... ok
+test_08_excel_clean_values (test_quick_tasks.WorkflowChecks.test_08_excel_clean_values) ... ok
+test_09_excel_report_exact_totals (test_quick_tasks.WorkflowChecks.test_09_excel_report_exact_totals) ... ok
+test_10_excel_merge_has_provenance (test_quick_tasks.WorkflowChecks.test_10_excel_merge_has_provenance) ... ok
+test_actual_excel_formula_rejected (test_quick_tasks.WorkflowChecks.test_actual_excel_formula_rejected) ... ok
+test_amounts_finite_nonnegative_and_rounded (test_quick_tasks.WorkflowChecks.test_amounts_finite_nonnegative_and_rounded) ... ok
+test_conflicting_duplicate_does_not_replace_output (test_quick_tasks.WorkflowChecks.test_conflicting_duplicate_does_not_replace_output) ... ok
+test_duplicate_merge_ids_refused (test_quick_tasks.WorkflowChecks.test_duplicate_merge_ids_refused) ... ok
+test_duplicate_reconciliation_keys_refused (test_quick_tasks.WorkflowChecks.test_duplicate_reconciliation_keys_refused) ... ok
+test_every_workflow_preserves_sources (test_quick_tasks.WorkflowChecks.test_every_workflow_preserves_sources) ... ok
+test_formula_shaped_excel_text_stays_text (test_quick_tasks.WorkflowChecks.test_formula_shaped_excel_text_stays_text) ... ok
+test_malformed_json_refused (test_quick_tasks.WorkflowChecks.test_malformed_json_refused) ... ok
+test_missing_excel_id_refused (test_quick_tasks.WorkflowChecks.test_missing_excel_id_refused) ... ok
+test_naive_date_refused (test_quick_tasks.WorkflowChecks.test_naive_date_refused) ... ok
+test_row_limit_refused (test_quick_tasks.WorkflowChecks.test_row_limit_refused) ... ok
+test_source_cannot_be_output (test_quick_tasks.WorkflowChecks.test_source_cannot_be_output) ... ok
+test_unexpected_excel_sheet_refused (test_quick_tasks.WorkflowChecks.test_unexpected_excel_sheet_refused) ... ok
+test_wrong_csv_header_refused (test_quick_tasks.WorkflowChecks.test_wrong_csv_header_refused) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.647s
+
+OK

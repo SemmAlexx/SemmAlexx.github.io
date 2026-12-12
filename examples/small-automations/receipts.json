@@ -1,0 +1,90 @@
+[
+  {
+    "task": "csv-dedupe",
+    "inputRows": 3,
+    "outputRows": 2,
+    "exactDuplicatesRemoved": 1,
+    "sourcePreserved": true,
+    "outputSha256": "bdaeb104ae5ac36c15a081b97636d20312f2ed3222fb4e2973107ea0355b297d"
+  },
+  {
+    "task": "json-flatten",
+    "inputRecords": 2,
+    "outputRows": 2,
+    "mappedFields": 3,
+    "sourcePreserved": true,
+    "outputSha256": "cdff986bb9730f2374d52e4b1892024d2391d347fe2ed91e5684b32f2f7c33d4"
+  },
+  {
+    "task": "csv-merge",
+    "inputFiles": 2,
+    "outputRows": 3,
+    "uniqueOrderIds": true,
+    "sourcePreserved": true,
+    "outputSha256": "8476ac22a6929edb4b03eda9d89f4ac0d0ef7c860c17d2b611155edb6cb32f52"
+  },
+  {
+    "task": "reconcile",
+    "comparisonRows": 4,
+    "statuses": {
+      "matched": 1,
+      "amount_changed": 1,
+      "missing_right": 1,
+      "missing_left": 1
+    },
+    "sourcePreserved": true,
+    "outputSha256": "1b03301be17a2d8e2c0d1d740d60e810ebcb11c37fb05cbc56422711ff65e751"
+  },
+  {
+    "task": "validate",
+    "rows": 3,
+    "accepted": 1,
+    "review": 2,
+    "emailDeliverabilityChecked": false,
+    "sourcePreserved": true,
+    "outputSha256": "7098cbb19f3e1b87e043e26c237ee057da4fce6da2a9061ab546bfd9d52423b0"
+  },
+  {
+    "task": "utc-dates",
+    "events": 2,
+    "outputTimezone": "UTC",
+    "guessedTimezones": 0,
+    "sourcePreserved": true,
+    "outputSha256": "6d8a72fe5a6625aa93e26f173637c42f0e906d53d373b2a71c11303c48b23dff"
+  },
+  {
+    "task": "csv-delimiter",
+    "rows": 2,
+    "inputDelimiter": ";",
+    "outputDelimiter": ",",
+    "encoding": "UTF-8",
+    "sourcePreserved": true,
+    "outputSha256": "c320f2b6eed34ca47637c304d487e8f75da7725bbdb8014fc00acdaf1caac34e"
+  },
+  {
+    "task": "excel-cleanup",
+    "inputRows": 2,
+    "outputRows": 2,
+    "outputSheets": 1,
+    "formulasGenerated": 0,
+    "sourcePreserved": true,
+    "outputSha256": "48b752495a85cc3eec2106da82dfd9491709b81276b7491757b439ef7ea3723c"
+  },
+  {
+    "task": "excel-report",
+    "orders": 3,
+    "regions": 2,
+    "grandTotal": "216.50",
+    "calculation": "Python Decimal; no Excel recalculation required",
+    "sourcePreserved": true,
+    "outputSha256": "d0a8a1fb76a30c2f7f7903647bc90f42f04cf3d23fcf525eb9bec4b2818e1eb6"
+  },
+  {
+    "task": "excel-merge",
+    "inputWorkbooks": 2,
+    "outputRows": 3,
+    "sourceColumn": true,
+    "sourcePreserved": true,
+    "outputSha256": "3fc9d211f6c6edd4d7a0b5dd609afeea66917905baa6d383c63a020dae6ce12a"
+  }
+]
